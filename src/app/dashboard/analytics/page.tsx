@@ -33,7 +33,6 @@ export default function Analytics() {
                     Analytics Dashboard
                 </h1>
 
-                {/* Overview Metrics Section */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
                     {metrics.map((metric, index) => (
                         <div
@@ -48,15 +47,17 @@ export default function Analytics() {
                                 <h3 className="text-xl font-semibold text-gray-700">
                                     {metric.title}
                                 </h3>
-
                                 <p className="text-lg text-gray-600 mt-2">
                                     {metric.value}
                                 </p>
                             </div>
-
                             <div className="text-right">
                                 <p
-                                    className={`text-sm mt-2 ${metric.isPositive ? 'text-green-600' : 'text-red-600'}`}
+                                    className={`text-sm mt-2 ${
+                                        metric.isPositive
+                                            ? 'text-green-600'
+                                            : 'text-red-600'
+                                    }`}
                                 >
                                     {metric.change}
                                 </p>
@@ -65,81 +66,72 @@ export default function Analytics() {
                     ))}
                 </div>
 
-                {/* Charts Section (Placeholder For Graph) */}
                 <div className="mb-8">
                     <h2 className="text-xl font-semibold text-gray-700 mb-4">
                         Website Traffic
                     </h2>
-
                     <div className="bg-gray-100 rounded-lg h-72">
-                        Charts Placeholder
+                        <div className="h-full flex items-center justify-center text-gray-500">
+                            Chart Placeholder
+                        </div>
                     </div>
                 </div>
 
                 <div className="mb-8">
                     <h2 className="text-xl font-semibold text-gray-700 mb-4">
-                        Website Traffic
+                        User Sign-Ups
                     </h2>
-
                     <div className="bg-gray-100 rounded-lg h-72">
-                        Charts Placeholder
+                        <div className="h-full flex items-center justify-center text-gray-500">
+                            Chart Placeholder
+                        </div>
                     </div>
                 </div>
 
-                {/* Recent Activities */}
                 <div className="mb-8">
                     <h2 className="text-xl font-semibold text-gray-700 mb-4">
-                        Recent Activities
+                        Recent Activity
                     </h2>
-
-                    <ul>
+                    <ul className="space-y-4">
                         <li className="flex items-center justify-between bg-white rounded-lg shadow-md p-4">
                             <div>
                                 <h3 className="text-lg font-semibold text-gray-700">
                                     User Registration
                                 </h3>
-
                                 <p className="text-sm text-gray-600">
-                                    New user signed up on 2027-01-02
+                                    New user signed up on 2025-02-16
                                 </p>
                             </div>
-
                             <div>
                                 <p className="text-sm text-gray-500">
                                     +10 Users
                                 </p>
                             </div>
                         </li>
-
                         <li className="flex items-center justify-between bg-white rounded-lg shadow-md p-4">
                             <div>
                                 <h3 className="text-lg font-semibold text-gray-700">
                                     Sales Increase
                                 </h3>
-
                                 <p className="text-sm text-gray-600">
-                                    Sales grew by 12% on 2027-01-02
+                                    Sales grew by 12% on 2025-02-14
                                 </p>
                             </div>
-
                             <div>
                                 <p className="text-sm text-gray-500">
                                     +$15,000
                                 </p>
                             </div>
                         </li>
-
                         <li className="flex items-center justify-between bg-white rounded-lg shadow-md p-4">
                             <div>
                                 <h3 className="text-lg font-semibold text-gray-700">
                                     Website Traffic Surge
                                 </h3>
-
                                 <p className="text-sm text-gray-600">
-                                    Traffic increased by 8% on 2027-01-02
+                                    Traffic increased by 8% on 2025-02-13
                                 </p>
                             </div>
-
                             <div>
                                 <p className="text-sm text-gray-500">
                                     +200 Visits
