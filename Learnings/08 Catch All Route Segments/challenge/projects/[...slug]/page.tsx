@@ -3,9 +3,10 @@ const Project = async ({ params }: { params: Promise<{ slug: string[] }> }) => {
 
     return (
         <div>
+            <h1>Product ID: {slug.join(', ')}</h1>
             <ul className="list-disc pl-5">
-                {slug.map((s) => (
-                    <li key={s}>{s}</li>
+                {slug.map((s, index) => (
+                    <li key={index}>{s}</li>
                 ))}
             </ul>
         </div>
