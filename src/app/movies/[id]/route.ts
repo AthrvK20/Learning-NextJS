@@ -1,4 +1,3 @@
-import { error } from 'console';
 import { movies } from '../db';
 
 // Backend Dynamic Route: GET
@@ -16,7 +15,6 @@ export async function GET(
 }
 
 // Dynamic Route: PATCH
-
 export async function PATCH(
     req: Request,
     { params }: { params: Promise<{ id: string }> },
@@ -53,4 +51,29 @@ export async function PATCH(
             status: 400,
         });
     }
+}
+
+// Dynamic Route: DELETE
+export async function DELETE(
+    _req: Request,
+    { params }: { params: Promise<{ id: string }> },
+) {
+    const { id } = await params;
+    const movieId = +id;
+
+    // Find the movie index
+    const index = movies.findIndex((m) => m.id === movieId);
+
+    if (index === -1) {
+        return new Response(JSON.stringify({ error: 'Movie Not Found' }), {
+            status: 404,
+        });
+    }
+
+    movies.splice(index, 1);
+
+    return new Response(
+        JSON.stringify({ message: 'Movie deleted successfully' }),
+        { status: 200 },
+    );
 }
