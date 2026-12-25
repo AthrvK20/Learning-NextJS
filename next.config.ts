@@ -17,6 +17,9 @@ const nextConfig: NextConfig = {
     experimental: {
         agentUpgrade: false,
     },
+    images: {
+        domains: ['plus.unsplash.com'],
+    },
 };
 
 export default nextConfig;
