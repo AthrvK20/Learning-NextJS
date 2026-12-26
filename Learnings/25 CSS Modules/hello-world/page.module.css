@@ -1,0 +1,15 @@
+/* The file name can start with anything:
+    page.module.css
+    banana.module.css
+    apple.module.css
+*/
+
+.title {
+    font-size: 24px;
+    background-color: teal;
+    text-align: center;
+    padding: 2rem;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: white;
+}
